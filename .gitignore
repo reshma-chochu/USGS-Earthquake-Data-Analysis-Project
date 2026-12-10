@@ -1,0 +1,18 @@
+
+# Environment variables - confidential
+.env
+.env.*
+
+# Allow sample configuration
+!.env.example
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
